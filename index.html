@@ -168,27 +168,37 @@ h2{font-size:24px;font-weight:900;margin:34px 0 14px;line-height:1.2}
 
 <script>
 (function(){
-  var FIN_97 = Date.UTC(2026,10,30,4,59,59); // 29/11 11:59:59 PM de Nueva York
+  var FIN_HOY = Date.UTC(2026,10,30,4,59,59); // 29/11 11:59:59 PM de Nueva York (lo que se dijo en el vivo)
+  var FIN_97 = Date.UTC(2026,10,30,22,0,0);   // 30/11 5:00 PM de Nueva York (las horas de más, Leo 29/11)
   var L97 = "https://whop.com/checkout/plan_4lQR7tUzTiIL3/";
   var L197 = "https://whop.com/checkout/plan_Zsf90pTr6DCSZ/";
   function q(s){return document.querySelectorAll(s);}
+  function el(id){return document.getElementById(id);}
   function pad(n){return (n<10?"0":"")+n;}
   function tick(){
-    var left = FIN_97 - Date.now();
-    if (left <= 0) {
+    var now = Date.now();
+    if (now >= FIN_97) {
       q(".js-price").forEach(function(e){e.textContent="197";});
       q(".js-link").forEach(function(e){e.href=L197;});
-      document.getElementById("badge").textContent="Precio especial de esta semana";
-      document.getElementById("when").textContent="Precio especial por tiempo limitado";
-      document.getElementById("todayTxt").textContent="Esta semana lo llevás por";
-      document.getElementById("after").textContent="Pago único · Acceso de por vida";
-      var cd=document.getElementById("cd"); if(cd) cd.style.display="none";
+      el("badge").textContent="Precio especial de esta semana";
+      el("when").textContent="Precio especial por tiempo limitado";
+      el("todayTxt").textContent="Esta semana lo llevás por";
+      el("after").textContent="Pago único · Acceso de por vida";
+      var cd=el("cd"); if(cd) cd.style.display="none";
       return;
     }
-    var s=Math.floor(left/1000), h=Math.floor(s/3600), m=Math.floor((s%3600)/60);
-    document.getElementById("h").textContent=pad(h);
-    document.getElementById("m").textContent=pad(m);
-    document.getElementById("s").textContent=pad(s%60);
+    var fin = FIN_HOY;
+    if (now >= FIN_HOY) {
+      fin = FIN_97;
+      el("badge").textContent="Última oportunidad · solo unas horas más";
+      el("when").textContent="Lo dejamos abierto unas horas más: hasta hoy a las 5:00 PM de Nueva York";
+      el("todayTxt").textContent="Hasta hoy a las 5:00 PM lo llevás por";
+      el("after").textContent="A las 5:00 PM de Nueva York pasa a USD 197.";
+    }
+    var s=Math.floor((fin-now)/1000), h=Math.floor(s/3600), m=Math.floor((s%3600)/60);
+    el("h").textContent=pad(h);
+    el("m").textContent=pad(m);
+    el("s").textContent=pad(s%60);
     setTimeout(tick,1000);
   }
   tick();
