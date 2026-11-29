@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mastery en Acciones y ETFs · Wall Street con Leo</title>
+<meta name="description" content="Todo lo que incluye el Mastery en Acciones y ETFs de Leo Arrieta: 12 módulos, 45 microclases, el seminario completo y los bonos. Acceso de por vida.">
+<style>
+:root{--y:#F8BA00;--bg:#0b0b0c;--card:#151517;--line:rgba(255,255,255,.10);--mut:rgba(255,255,255,.66);--g:#22c55e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.45;padding-bottom:96px}
+.wrap{max-width:640px;margin:0 auto;padding:0 18px}
+.top{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 0;font-size:12px;letter-spacing:.22em;font-weight:800;color:var(--y);text-transform:uppercase;border-bottom:1px solid var(--line)}
+.bf{display:inline-block;background:var(--y);color:#000;font-weight:900;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;border-radius:8px;transform:rotate(-2deg)}
+.hero{text-align:center;padding:28px 0 8px}
+h1{font-size:34px;line-height:1.1;font-weight:900;margin:16px 0 10px}
+h1 span,.y{color:var(--y)}
+.sub{color:var(--mut);font-size:17px}
+.price{margin:22px 0 6px;text-align:center}
+.old{color:var(--mut);font-size:20px;text-decoration:line-through;text-decoration-color:#ef4444;text-decoration-thickness:3px}
+.new{font-size:64px;font-weight:900;color:var(--y);line-height:1}
+.new small{font-size:22px;vertical-align:28px;margin-right:4px}
+.when{font-size:15px;color:var(--mut);margin-top:6px}
+.cd{display:flex;justify-content:center;gap:10px;margin:16px 0 4px}
+.cd div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 0;width:78px;text-align:center}
+.cd b{display:block;font-size:30px;font-weight:900}
+.cd span{font-size:10px;letter-spacing:.18em;color:var(--mut)}
+.btn{display:block;text-align:center;background:var(--y);color:#000;font-weight:900;font-size:19px;text-decoration:none;padding:18px 16px;border-radius:14px;margin:18px 0 6px;box-shadow:0 8px 30px rgba(248,186,0,.25)}
+.btn:active{transform:scale(.98)}
+.safe{text-align:center;font-size:13px;color:var(--mut)}
+h2{font-size:24px;font-weight:900;margin:34px 0 14px;line-height:1.2}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:12px}
+.tag{display:inline-block;background:var(--y);color:#000;font-weight:900;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:6px}
+.row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-top:10px}
+.row b{font-size:18px;line-height:1.25}
+.row .d{font-size:14px;color:var(--mut);margin-top:3px}
+.val{color:var(--y);font-weight:900;font-size:17px;white-space:nowrap}
+.mods{list-style:none;margin-top:12px;counter-reset:m}
+.mods li{counter-increment:m;display:flex;gap:10px;font-size:15px;padding:7px 0;border-top:1px solid var(--line)}
+.mods li:before{content:counter(m,decimal-leading-zero);color:var(--y);font-weight:900;min-width:24px}
+.res{list-style:none;margin-top:8px}
+.res li{display:flex;justify-content:space-between;gap:10px;font-size:15px;padding:8px 0;border-top:1px solid var(--line)}
+.total{border:2px solid var(--y);text-align:center;box-shadow:0 0 40px rgba(248,186,0,.15)}
+.total .t1{font-size:16px;font-weight:800;color:var(--y)}
+.total .t2{font-size:46px;font-weight:900;line-height:1.05}
+.total .t3{font-size:15px;color:var(--mut)}
+.today{text-align:center;margin-top:16px}
+.today .t1{font-size:17px;font-weight:800}
+.check{list-style:none}
+.check li{padding:8px 0 8px 30px;position:relative;font-size:16px;border-top:1px solid var(--line)}
+.check li:first-child{border-top:0}
+.check li:before{content:"✓";position:absolute;left:4px;color:var(--g);font-weight:900}
+.leo{display:flex;gap:14px;align-items:center}
+.leo .av{flex:0 0 64px;height:64px;border-radius:50%;background:var(--y);color:#000;font-weight:900;font-size:26px;display:flex;align-items:center;justify-content:center}
+.faq b{display:block;font-size:16px;margin-bottom:4px}
+.faq p{font-size:15px;color:var(--mut)}
+.legal{font-size:12px;color:var(--mut);text-align:center;margin:30px 0 10px;line-height:1.5}
+.bar{position:fixed;left:0;right:0;bottom:0;background:rgba(11,11,12,.96);border-top:1px solid var(--line);padding:10px 18px calc(10px + env(safe-area-inset-bottom));backdrop-filter:blur(8px)}
+.bar .in{max-width:640px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.bar .p{font-weight:900;font-size:22px;color:var(--y);white-space:nowrap}
+.bar .p s{color:var(--mut);font-size:14px;font-weight:600;margin-right:6px}
+.bar a{flex:1;text-align:center;background:var(--y);color:#000;font-weight:900;text-decoration:none;padding:14px 10px;border-radius:12px;font-size:16px}
+</style>
+</head>
+<body>
+<div class="top">Wall Street con Leo</div>
+<div class="wrap">
+
+  <section class="hero">
+    <span class="bf" id="badge">Black Friday · solo hoy</span>
+    <h1>Mastery en <span>Acciones y ETFs</span></h1>
+    <p class="sub">Todo mi sistema para invertir con un plan, paso a paso y desde cero. A tu ritmo, desde tu casa.</p>
+    <div class="price">
+      <div class="old">USD 397</div>
+      <div class="new"><small>USD</small><span class="js-price">97</span></div>
+      <div class="when" id="when">Solo hasta hoy a las 11:59 PM de Nueva York</div>
+      <div class="cd" id="cd"><div><b id="h">00</b><span>HORAS</span></div><div><b id="m">00</b><span>MIN</span></div><div><b id="s">00</b><span>SEG</span></div></div>
+    </div>
+    <a class="btn js-link" href="https://whop.com/checkout/plan_4lQR7tUzTiIL3/">QUIERO ENTRAR POR USD <span class="js-price">97</span> →</a>
+    <p class="safe">Pago único · Acceso de por vida · Pago seguro</p>
+  </section>
+
+  <h2>Todo lo que tenés adentro</h2>
+
+  <div class="card">
+    <span class="tag">La formación</span>
+    <div class="row"><div><b>12 módulos · 45 microclases</b><div class="d">Desde qué es la bolsa hasta tu propia revisión semanal.</div></div><div class="val">USD 147</div></div>
+    <ol class="mods">
+      <li>Bienvenida y expectativas realistas</li>
+      <li>La bolsa, el bróker y tus herramientas</li>
+      <li>Tendencias y el ciclo del mercado</li>
+      <li>Las velas japonesas, leídas de verdad</li>
+      <li>Techos y pisos</li>
+      <li>Las medias móviles</li>
+      <li>Las bandas de Bollinger</li>
+      <li>Técnico y fundamental: elegir buenas empresas</li>
+      <li>Los ETFs apalancados, con sus riesgos</li>
+      <li>Tu plan: órdenes, alarmas y salidas</li>
+      <li>Mentalidad: menos es más y las correcciones</li>
+      <li>Práctica guiada y tu revisión semanal</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <span class="tag">El seminario completo</span>
+    <div class="row"><div><b>Bootcamp intensivo · 2 días</b><div class="d">Más de 10 horas de formación, grabado, tema por tema.</div></div><div class="val">USD 97</div></div>
+  </div>
+
+  <div class="card">
+    <span class="tag">Bono 1</span>
+    <div class="row"><div><b>La guía simple para invertir en acciones y ETFs</b><div class="d">Libro digital de más de 190 páginas, paso a paso y con ejercicios.</div></div><div class="val">USD 47</div></div>
+  </div>
+
+  <div class="card">
+    <span class="tag">Bono 2 · Tus recursos</span>
+    <ul class="res">
+      <li><span>Tu regla de pérdida máxima</span><span class="val">USD 17</span></li>
+      <li><span>Riesgos de los ETFs apalancados</span><span class="val">USD 17</span></li>
+      <li><span>Cómo abrir tu cuenta en el bróker</span><span class="val">USD 17</span></li>
+      <li><span>Glosario básico de Wall Street</span><span class="val">USD 12</span></li>
+      <li><span>Tu proceso en 7 pasos</span><span class="val">USD 27</span></li>
+      <li><span>Checklist de revisión semanal</span><span class="val">USD 16</span></li>
+    </ul>
+  </div>
+
+  <div class="card total">
+    <div class="t1">Todo esto vale</div>
+    <div class="t2">USD 397</div>
+    <div class="t3">♾️ con acceso de por vida</div>
+  </div>
+
+  <div class="today">
+    <div class="t1" id="todayTxt">Hoy, solo por hoy, lo llevás por</div>
+    <div class="new" style="margin-top:6px"><small>USD</small><span class="js-price">97</span></div>
+  </div>
+  <a class="btn js-link" href="https://whop.com/checkout/plan_4lQR7tUzTiIL3/">QUIERO ENTRAR POR USD <span class="js-price">97</span> →</a>
+  <p class="safe" id="after">Desde mañana pasa a USD 197.</p>
+
+  <h2>Es para vos si…</h2>
+  <div class="card">
+    <ul class="check">
+      <li>Tenés tu dinero quieto y querés que trabaje para vos.</li>
+      <li>Querés invertir con un plan, sin vivir pegado a la pantalla.</li>
+      <li>Arrancás de cero o ya probaste y no te fue bien.</li>
+      <li>Preferís aprender a tu ritmo, las veces que quieras.</li>
+    </ul>
+  </div>
+
+  <h2>Quién te enseña</h2>
+  <div class="card leo">
+    <div class="av">L</div>
+    <div><b>Leo Arrieta</b><div class="d" style="color:var(--mut);font-size:15px">Mentor e inversionista en la bolsa de Estados Unidos. Enseña acciones y ETFs con su método de inversiones posicionadas: empresa, precio y paciencia.</div></div>
+  </div>
+
+  <h2>Preguntas</h2>
+  <div class="card faq"><b>¿Necesito saber algo antes?</b><p>No. Arrancás desde cero: qué es la bolsa, cómo elegir tu bróker y cómo abrir tu cuenta.</p></div>
+  <div class="card faq"><b>¿Cuánto tiempo tengo para verlo?</b><p>Para siempre. Es acceso de por vida: lo ves a tu ritmo, desde el celular o la compu.</p></div>
+  <div class="card faq"><b>¿Tengo que estar mirando el gráfico todo el día?</b><p>No. Trabajamos en gráficos diarios, con un plan, para que tu dinero trabaje mientras vos vivís.</p></div>
+  <div class="card faq"><b>¿Es un pago único?</b><p>Sí. Un solo pago, sin suscripciones. Según tu país, el checkout también te deja pagarlo en cuotas.</p></div>
+
+  <a class="btn js-link" href="https://whop.com/checkout/plan_4lQR7tUzTiIL3/">QUIERO ENTRAR POR USD <span class="js-price">97</span> →</a>
+
+  <p class="legal">Contenido educativo · No es recomendación de inversión.<br>Invertir implica riesgo: los resultados pasados no garantizan resultados futuros.<br>© Wall Street con Leo</p>
+</div>
+
+<div class="bar"><div class="in"><div class="p"><s>USD 397</s>USD <span class="js-price">97</span></div><a class="js-link" href="https://whop.com/checkout/plan_4lQR7tUzTiIL3/">ENTRAR AHORA →</a></div></div>
+
+<script>
+(function(){
+  var FIN_97 = Date.UTC(2026,10,30,4,59,59); // 29/11 11:59:59 PM de Nueva York
+  var L97 = "https://whop.com/checkout/plan_4lQR7tUzTiIL3/";
+  var L197 = "https://whop.com/checkout/plan_Zsf90pTr6DCSZ/";
+  function q(s){return document.querySelectorAll(s);}
+  function pad(n){return (n<10?"0":"")+n;}
+  function tick(){
+    var left = FIN_97 - Date.now();
+    if (left <= 0) {
+      q(".js-price").forEach(function(e){e.textContent="197";});
+      q(".js-link").forEach(function(e){e.href=L197;});
+      document.getElementById("badge").textContent="Precio especial de esta semana";
+      document.getElementById("when").textContent="Precio especial por tiempo limitado";
+      document.getElementById("todayTxt").textContent="Esta semana lo llevás por";
+      document.getElementById("after").textContent="Pago único · Acceso de por vida";
+      var cd=document.getElementById("cd"); if(cd) cd.style.display="none";
+      return;
+    }
+    var s=Math.floor(left/1000), h=Math.floor(s/3600), m=Math.floor((s%3600)/60);
+    document.getElementById("h").textContent=pad(h);
+    document.getElementById("m").textContent=pad(m);
+    document.getElementById("s").textContent=pad(s%60);
+    setTimeout(tick,1000);
+  }
+  tick();
+})();
+</script>
+</body>
+</html>
