@@ -23,7 +23,7 @@ h1 span,.y{color:var(--y)}
 .new small{font-size:22px;vertical-align:28px;margin-right:4px}
 .when{font-size:15px;color:var(--mut);margin-top:6px}
 .cd{display:flex;justify-content:center;gap:10px;margin:16px 0 4px}
-.cd div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 0;width:78px;text-align:center}
+.cd div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 0;width:70px;text-align:center}
 .cd b{display:block;font-size:30px;font-weight:900}
 .cd span{font-size:10px;letter-spacing:.18em;color:var(--mut)}
 .btn{display:block;text-align:center;background:var(--y);color:#000;font-weight:900;font-size:19px;text-decoration:none;padding:18px 16px;border-radius:14px;margin:18px 0 6px;box-shadow:0 8px 30px rgba(248,186,0,.25)}
@@ -68,16 +68,16 @@ h2{font-size:24px;font-weight:900;margin:34px 0 14px;line-height:1.2}
 <div class="wrap">
 
   <section class="hero">
-    <span class="bf" id="badge">Black Friday · solo hoy</span>
+    <span class="bf" id="badge">Cyber Monday · toda la semana</span>
     <h1>Mastery en <span>Acciones y ETFs</span></h1>
     <p class="sub">Todo mi sistema para invertir con un plan, paso a paso y desde cero. A tu ritmo, desde tu casa.</p>
     <div class="price">
       <div class="old">USD 397</div>
-      <div class="new"><small>USD</small><span class="js-price">97</span></div>
-      <div class="when" id="when">Solo hasta hoy a las 11:59 PM de Nueva York</div>
-      <div class="cd" id="cd"><div><b id="h">00</b><span>HORAS</span></div><div><b id="m">00</b><span>MIN</span></div><div><b id="s">00</b><span>SEG</span></div></div>
+      <div class="new"><small>USD</small><span class="js-price">197</span></div>
+      <div class="when" id="when">Lo extendemos toda la semana: hasta el domingo 6/12 a las 11:59 PM de Nueva York</div>
+      <div class="cd" id="cd"><div><b id="d">0</b><span>DÍAS</span></div><div><b id="h">00</b><span>HORAS</span></div><div><b id="m">00</b><span>MIN</span></div><div><b id="s">00</b><span>SEG</span></div></div>
     </div>
-    <a class="btn js-link" href="https://whop.com/checkout/plan_4lQR7tUzTiIL3/">QUIERO ENTRAR POR USD <span class="js-price">97</span> →</a>
+    <a class="btn js-link" href="https://whop.com/checkout/plan_Zsf90pTr6DCSZ/">QUIERO ENTRAR POR USD <span class="js-price">197</span> →</a>
     <p class="safe">Pago único · Acceso de por vida · Pago seguro</p>
   </section>
 
@@ -131,11 +131,11 @@ h2{font-size:24px;font-weight:900;margin:34px 0 14px;line-height:1.2}
   </div>
 
   <div class="today">
-    <div class="t1" id="todayTxt">Hoy, solo por hoy, lo llevás por</div>
-    <div class="new" style="margin-top:6px"><small>USD</small><span class="js-price">97</span></div>
+    <div class="t1" id="todayTxt">Por Cyber Monday, esta semana lo llevás por</div>
+    <div class="new" style="margin-top:6px"><small>USD</small><span class="js-price">197</span></div>
   </div>
-  <a class="btn js-link" href="https://whop.com/checkout/plan_4lQR7tUzTiIL3/">QUIERO ENTRAR POR USD <span class="js-price">97</span> →</a>
-  <p class="safe" id="after">Desde mañana pasa a USD 197.</p>
+  <a class="btn js-link" href="https://whop.com/checkout/plan_Zsf90pTr6DCSZ/">QUIERO ENTRAR POR USD <span class="js-price">197</span> →</a>
+  <p class="safe" id="after">El lunes 7/12 vuelve a su precio original: USD 397.</p>
 
   <h2>Es para vos si…</h2>
   <div class="card">
@@ -159,43 +159,35 @@ h2{font-size:24px;font-weight:900;margin:34px 0 14px;line-height:1.2}
   <div class="card faq"><b>¿Tengo que estar mirando el gráfico todo el día?</b><p>No. Trabajamos en gráficos diarios, con un plan, para que tu dinero trabaje mientras vos vivís.</p></div>
   <div class="card faq"><b>¿Es un pago único?</b><p>Sí. Un solo pago, sin suscripciones. Según tu país, el checkout también te deja pagarlo en cuotas.</p></div>
 
-  <a class="btn js-link" href="https://whop.com/checkout/plan_4lQR7tUzTiIL3/">QUIERO ENTRAR POR USD <span class="js-price">97</span> →</a>
+  <a class="btn js-link" href="https://whop.com/checkout/plan_Zsf90pTr6DCSZ/">QUIERO ENTRAR POR USD <span class="js-price">197</span> →</a>
 
   <p class="legal">Contenido educativo · No es recomendación de inversión.<br>Invertir implica riesgo: los resultados pasados no garantizan resultados futuros.<br>© Wall Street con Leo</p>
 </div>
 
-<div class="bar"><div class="in"><div class="p"><s>USD 397</s>USD <span class="js-price">97</span></div><a class="js-link" href="https://whop.com/checkout/plan_4lQR7tUzTiIL3/">ENTRAR AHORA →</a></div></div>
+<div class="bar"><div class="in"><div class="p"><s>USD 397</s>USD <span class="js-price">197</span></div><a class="js-link" href="https://whop.com/checkout/plan_Zsf90pTr6DCSZ/">ENTRAR AHORA →</a></div></div>
 
 <script>
 (function(){
-  var FIN_HOY = Date.UTC(2026,10,30,4,59,59); // 29/11 11:59:59 PM de Nueva York (lo que se dijo en el vivo)
-  var FIN_97 = Date.UTC(2026,10,30,22,0,0);   // 30/11 5:00 PM de Nueva York (las horas de más, Leo 29/11)
-  var L97 = "https://whop.com/checkout/plan_4lQR7tUzTiIL3/";
-  var L197 = "https://whop.com/checkout/plan_Zsf90pTr6DCSZ/";
+  var FIN = Date.UTC(2026,11,7,4,59,59); // domingo 6/12 11:59:59 PM de Nueva York: termina el precio de Cyber Monday (Leo 30/11)
   function q(s){return document.querySelectorAll(s);}
   function el(id){return document.getElementById(id);}
   function pad(n){return (n<10?"0":"")+n;}
   function tick(){
     var now = Date.now();
-    if (now >= FIN_97) {
-      q(".js-price").forEach(function(e){e.textContent="197";});
-      q(".js-link").forEach(function(e){e.href=L197;});
-      el("badge").textContent="Precio especial de esta semana";
-      el("when").textContent="Precio especial por tiempo limitado";
-      el("todayTxt").textContent="Esta semana lo llevás por";
-      el("after").textContent="Pago único · Acceso de por vida";
+    if (now >= FIN) {
+      q(".js-price").forEach(function(e){e.textContent="397";});
+      q(".js-link").forEach(function(e){e.style.display="none";});
+      q(".old").forEach(function(e){e.style.display="none";});
+      el("badge").textContent="Cyber Monday terminado";
+      el("when").textContent="El precio especial terminó";
+      el("todayTxt").textContent="Volvió a su precio original";
+      el("after").textContent="";
       var cd=el("cd"); if(cd) cd.style.display="none";
+      var bar=document.querySelector(".bar"); if(bar) bar.style.display="none";
       return;
     }
-    var fin = FIN_HOY;
-    if (now >= FIN_HOY) {
-      fin = FIN_97;
-      el("badge").textContent="Última oportunidad · solo unas horas más";
-      el("when").textContent="Lo dejamos abierto unas horas más: hasta hoy a las 5:00 PM de Nueva York";
-      el("todayTxt").textContent="Hasta hoy a las 5:00 PM lo llevás por";
-      el("after").textContent="A las 5:00 PM de Nueva York pasa a USD 197.";
-    }
-    var s=Math.floor((fin-now)/1000), h=Math.floor(s/3600), m=Math.floor((s%3600)/60);
+    var s=Math.floor((FIN-now)/1000), d=Math.floor(s/86400), h=Math.floor((s%86400)/3600), m=Math.floor((s%3600)/60);
+    el("d").textContent=d;
     el("h").textContent=pad(h);
     el("m").textContent=pad(m);
     el("s").textContent=pad(s%60);
