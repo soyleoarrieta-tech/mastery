@@ -191,7 +191,8 @@ h2{font-size:24px;font-weight:900;margin:34px 0 14px;line-height:1.2}
 
 <script>
 (function(){
-  var FIN = Date.UTC(2026,11,14,4,59,59); // domingo 13/12 11:59:59 PM de Nueva York: termina el 97 de la última masterclass del año; después, 197
+  var MEDIANOCHE = Date.UTC(2026,11,14,4,59,59); // domingo 13/12 11:59:59 PM de Nueva York: se termina la cuenta regresiva del vivo
+  var FIN = Date.UTC(2026,11,21,4,59,59); // domingo 20/12 11:59:59 PM de Nueva York: el 97 sigue toda la semana sin anunciarlo; después, 197
   function q(s){return document.querySelectorAll(s);}
   function el(id){return document.getElementById(id);}
   function pad(n){return (n<10?"0":"")+n;}
@@ -208,7 +209,17 @@ h2{font-size:24px;font-weight:900;margin:34px 0 14px;line-height:1.2}
       q(".js-regalo").forEach(function(e){e.style.display="none";});
       return;
     }
-    var s=Math.floor((FIN-now)/1000), d=Math.floor(s/86400), h=Math.floor((s%86400)/3600), m=Math.floor((s%3600)/60);
+    if (now >= MEDIANOCHE) {
+      el("badge").textContent="Precio especial de la masterclass";
+      el("when").textContent="Precio especial de la última masterclass del año";
+      el("todayTxt").textContent="Por la última masterclass del año, lo llevás por";
+      el("after").textContent="";
+      var cd2=el("cd"); if(cd2) cd2.style.display="none";
+      q(".js-regalo").forEach(function(e){e.style.display="none";});
+      setTimeout(tick,60000);
+      return;
+    }
+    var s=Math.floor((MEDIANOCHE-now)/1000), d=Math.floor(s/86400), h=Math.floor((s%86400)/3600), m=Math.floor((s%3600)/60);
     el("d").textContent=d;
     el("h").textContent=pad(h);
     el("m").textContent=pad(m);
