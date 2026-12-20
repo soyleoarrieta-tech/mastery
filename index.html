@@ -148,10 +148,8 @@ h2{font-size:33px;line-height:1.08;margin:18px 0 18px;text-align:center;text-wra
     <div class="price">
       <div class="old">USD 397</div>
       <div class="new"><small>USD</small><span class="js-price">97</span></div>
-      <div class="when no-dom" id="when">Precio especial de fin de año</div>
+      <div class="when" id="when">Precio especial de fin de año</div>
     </div>
-    <div class="hoy solo-dom"><div class="a">Solo hoy, domingo 20/12</div><div class="b">hasta las 11:59 PM de Nueva York</div>
-      <div class="cd"><div><b class="js-h">00</b><span>HORAS</span></div><div><b class="js-m">00</b><span>MIN</span></div><div><b class="js-s">00</b><span>SEG</span></div></div></div>
     <a class="btn js-link" href="https://mastery-leo.impultienda.ar/o/mastery">Quiero entrar por USD <span class="js-price">97</span> →</a>
     <p class="safe">Pago único · Acceso de por vida · Pago seguro</p>
     <p class="safe">¿En tu país no te deja pagar? <a class="js-alt" href="https://whop.com/checkout/plan_4lQR7tUzTiIL3/" style="color:inherit;text-decoration:underline">Pagá por acá</a></p>
@@ -217,7 +215,6 @@ h2{font-size:33px;line-height:1.08;margin:18px 0 18px;text-align:center;text-wra
     <div class="new"><small>USD</small><span class="js-price">97</span></div>
   </div>
   <a class="btn js-link" href="https://mastery-leo.impultienda.ar/o/mastery">Quiero entrar por USD <span class="js-price">97</span> →</a>
-  <p class="safe solo-dom">Desde mañana, lunes 21/12: USD 197.</p>
   <div class="regalo solo-dom">🎁 Las <b>3 primeras personas</b> que compren hoy tienen <b>una clase privada conmigo este martes</b>, con el mercado abierto.</div>
 
   <div class="sep"><svg viewBox="0 0 46 30" aria-hidden="true"><path d="M12 1V29" stroke="#3BD671" stroke-width="2"/><rect x="7" y="7" width="10" height="16" rx="1.5" fill="#3BD671"/><path d="M34 3V27" stroke="#E82A34" stroke-width="2"/><rect x="29" y="9" width="10" height="12" rx="1.5" fill="#E82A34"/></svg></div>
@@ -267,32 +264,13 @@ h2{font-size:33px;line-height:1.08;margin:18px 0 18px;text-align:center;text-wra
 <script>
 (function(){
   var DOMINGO = Date.UTC(2026,11,20,5,0,0);  // domingo 20/12 12:00 AM de Nueva York: aparecen la cuenta regresiva, el regalo y el cierre
-  var FIN = Date.UTC(2026,11,21,4,59,59);    // domingo 20/12 11:59:59 PM de Nueva York: pasa sola a USD 197
-  function q(s,f){Array.prototype.forEach.call(document.querySelectorAll(s),f);}
+  var FIN = Date.UTC(2026,11,21,4,59,59);    // domingo 20/12 11:59:59 PM de Nueva York: se van el regalo de las 3 primeras y el cierre de «es hoy»
   function el(id){return document.getElementById(id);}
-  function pad(n){return (n<10?"0":"")+n;}
+  // El precio NO cambia solo: queda en USD 97 hasta que Leo diga (20/12: «que no se cierre… después vemos cuando lo cambiamos»).
   function tick(){
-    var now = Date.now(), raiz = document.documentElement;
-    if (now >= FIN) {
-      raiz.setAttribute("data-fase","despues");
-      q(".js-price",function(e){e.textContent="197";});
-      q(".js-link",function(e){e.href="https://whop.com/checkout/plan_Zsf90pTr6DCSZ/";});
-      q(".js-alt",function(e){e.href="https://whop.com/checkout/plan_Zsf90pTr6DCSZ/";});
-      el("badge").textContent="Precio de lanzamiento";
-      el("when").textContent="El precio de Inversiones Navideñas terminó";
-      el("todayTxt").textContent="Hoy lo llevás por";
-      return;
-    }
-    if (now >= DOMINGO) {
-      raiz.setAttribute("data-fase","domingo");
-      el("badge").textContent="Inversiones Navideñas · solo hoy";
-      el("todayTxt").textContent="Por Inversiones Navideñas, hoy lo llevás por";
-      var s=Math.floor((FIN-now)/1000);
-      q(".js-h",function(e){e.textContent=pad(Math.floor(s/3600));});
-      q(".js-m",function(e){e.textContent=pad(Math.floor((s%3600)/60));});
-      q(".js-s",function(e){e.textContent=pad(s%60);});
-    } else raiz.setAttribute("data-fase","antes");
-    setTimeout(tick,1000);
+    var now = Date.now();
+    document.documentElement.setAttribute("data-fase", now >= DOMINGO && now < FIN ? "domingo" : "antes");
+    if (now < FIN) setTimeout(tick,1000);
   }
   tick();
   /* luces: velitas verdes y rojas */
